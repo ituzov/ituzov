@@ -3,40 +3,50 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0e0e10&height=170&section=header&text=Ilia%20Tuzov&fontColor=c4f82e&fontSize=56&fontAlignY=38&desc=Fullstack%20%C2%B7%20AI%20agents&descAlignY=60&descSize=18" width="100%" alt="Ilia Tuzov" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=C4F82E&center=true&vCenter=true&width=520&lines=%D0%A4%D1%83%D0%BB%D1%81%D1%82%D0%B5%D0%BA-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+ITUZOV+LAB;%D0%A3%D1%87%D1%83+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C+%D1%81+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8" />
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0E0E10&center=true&vCenter=true&width=520&lines=%D0%A4%D1%83%D0%BB%D1%81%D1%82%D0%B5%D0%BA-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+ITUZOV+LAB;%D0%A3%D1%87%D1%83+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C+%D1%81+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8" alt="Фулстек-разработчик. Делаю ITUZOV LAB. Учу работать с AI-агентами" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=C4F82E&center=true&vCenter=true&width=520&lines=Fullstack+developer;Self-hosted+everything;AI+agents+every+day" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0E0E10&center=true&vCenter=true&width=520&lines=Fullstack+developer;Self-hosted+everything;AI+agents+every+day" alt="Fullstack developer. Self-hosted everything. AI agents every day." />
 </picture>
 
-<a href="https://ituzov.dev"><img src="https://img.shields.io/badge/ituzov.dev-студия-0e0e10?style=for-the-badge&labelColor=0e0e10&color=2340e6" alt="Студия ituzov.dev" /></a>
-<a href="https://ituzovlab.ru"><img src="https://img.shields.io/badge/ITUZOV_LAB-c4f82e?style=for-the-badge&logoColor=0e0e10&labelColor=0e0e10&color=c4f82e" alt="ITUZOV LAB" /></a>
-<a href="https://t.me/ituzov_fun"><img src="https://img.shields.io/badge/Telegram-канал-0e0e10?style=for-the-badge&logo=telegram&logoColor=c4f82e" alt="Telegram-канал" /></a>
-<a href="https://t.me/ituzov_chat"><img src="https://img.shields.io/badge/Чат-Промптодельня-0e0e10?style=for-the-badge&logo=telegram&logoColor=c4f82e" alt="Чат Промптодельня" /></a>
+<a href="https://ituzov.dev"><img src="https://img.shields.io/badge/ituzov.dev-studio-0e0e10?style=for-the-badge&labelColor=0e0e10&color=2340e6" alt="ituzov.dev studio" /></a>
+<a href="https://opendirector.dev"><img src="https://img.shields.io/badge/Director-open_source-0e0e10?style=for-the-badge&labelColor=0e0e10&color=c4f82e" alt="Director" /></a>
 
 </div>
 
-### Обо мне
+### About
 
-Фулстек-разработчик. Делаю продукты целиком: от базы и бэкенда до
-интерфейса и деплоя на свой сервер.
+Fullstack developer. I build products end to end: database, backend,
+UI, and deployment to my own servers.
 
-Веду студию разработки [ituzov.dev](https://ituzov.dev): делаем софт для
-бизнеса быстро и называем цену этапа до старта.
-
-Сейчас строю [ITUZOV LAB](https://ituzovlab.ru), платформу с разборами и
-курсами про AI-агентов. Её я тоже написал и поддерживаю сам: Next.js,
-FastAPI, PostgreSQL, приём платежей, деплой через Dokploy.
+I run a small dev studio, [ituzov.dev](https://ituzov.dev): we build
+software for businesses fast and quote the price of each stage up front.
 
 ### Open source
 
-**[Директор](https://github.com/ituzov/director)** отвечает в директ Instagram
-на комментарии с кодовым словом. Человек пишет «гайд» под рилсом, и Директор
-присылает ему обещанное в личку. Ставится на свой сервер одной командой и
-ничего не стоит: код открыт под AGPL-3.0. Как поставить, написано на
+**[Director](https://github.com/ituzov/director)** replies to Instagram
+comments that contain a keyword. Someone writes "guide" under a reel,
+and Director sends them what was promised in DMs. Self-hosted, installs
+with one command, free under AGPL-3.0. Setup guide at
 [opendirector.dev](https://opendirector.dev).
 
-### Любимый стек
+**[social-mcp](https://github.com/ituzov/social-mcp)** is a local MCP
+server for Threads: posts, insights, publishing, and moderation.
+
+**[gearbox](https://github.com/ituzov/ituzov-gearbox)** is a gear lever
+for Claude Code: pull it and the model switches. tmux and vanilla JS,
+zero dependencies.
+
+I also send fixes upstream to the tools I use, like
+[Dokploy](https://github.com/Dokploy/dokploy).
+
+### Stack
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,nextjs,tailwind,nodejs,nestjs,postgres,redis,docker,kubernetes,linux,githubactions&perline=14" alt="Python, FastAPI, TypeScript, React, Next.js, Tailwind, Node.js, NestJS, PostgreSQL, Redis, Docker, Kubernetes, Linux, GitHub Actions" /><img src="claude.svg" width="60" height="48" alt="Claude" />
 
-Выкатываю на свои серверы через Dokploy. В работе каждый день: Claude Code,
-Codex, MCP-серверы, агенты на API.
+I deploy to my own servers with Dokploy. Daily tools: Claude Code,
+Codex, MCP servers, agents on the API.
+
+---
+
+<sub>In Russian: [Telegram channel](https://t.me/ituzov_fun) ·
+[Промптодельня chat](https://t.me/ituzov_chat) ·
+[ITUZOV LAB](https://ituzovlab.ru), courses on AI agents</sub>
